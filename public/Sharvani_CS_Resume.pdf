@@ -1,0 +1,74 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 4395 >>
+stream
+BT /F2 20 Tf 0.04 0.09 0.16 rg 1 0 0 1 54 752 Tm (SHARVANI C. S.) Tj ET
+BT /F1 11 Tf 0.05 0.58 0.53 rg 1 0 0 1 54 732 Tm (B.E. - Artificial Intelligence and Machine Learning Student) Tj ET
+BT /F1 9.5 Tf 0.35 0.42 0.51 rg 1 0 0 1 54 717 Tm (Bengaluru, Karnataka, India  |  csvani2006@gmail.com  |  github.com/csvani2006) Tj ET
+BT /F1 9.5 Tf 0.35 0.42 0.51 rg 1 0 0 1 54 703 Tm (LinkedIn: linkedin.com/in/sharvani-c-s-462617384  |  Vercel: vercel.com/cs-1c37) Tj ET
+0.85 0.88 0.92 RG 0.7 w 54 693 m 558 693 l S
+BT /F2 11 Tf 0.05 0.58 0.53 rg 1 0 0 1 54 677 Tm (PROFILE) Tj ET
+BT /F1 10 Tf 0.04 0.09 0.16 rg 1 0 0 1 54 662 Tm (Artificial Intelligence and Machine Learning undergraduate at REVA University with a CGPA of 9.5.) Tj ET
+BT /F1 10 Tf 0.04 0.09 0.16 rg 1 0 0 1 54 649 Tm (Interested in software development, artificial intelligence, machine learning, and building) Tj ET
+BT /F1 10 Tf 0.04 0.09 0.16 rg 1 0 0 1 54 636 Tm (technology-driven solutions to real-world problems. Familiar with programming and web) Tj ET
+BT /F1 10 Tf 0.04 0.09 0.16 rg 1 0 0 1 54 623 Tm (development fundamentals, focused on developing practical applications.) Tj ET
+0.85 0.88 0.92 RG 0.7 w 54 613 m 558 613 l S
+BT /F2 11 Tf 0.05 0.58 0.53 rg 1 0 0 1 54 597 Tm (EDUCATION) Tj ET
+BT /F2 10.5 Tf 0.04 0.09 0.16 rg 1 0 0 1 54 582 Tm (Bachelor of Engineering \(B.E.\) - Artificial Intelligence and Machine Learning) Tj ET
+BT /F1 10 Tf 0.35 0.42 0.51 rg 1 0 0 1 54 568 Tm (REVA University, Bengaluru  |  2025 - 2029 \(Expected\)  |  CGPA: 9.5) Tj ET
+0.85 0.88 0.92 RG 0.7 w 54 556 m 558 556 l S
+BT /F2 11 Tf 0.05 0.58 0.53 rg 1 0 0 1 54 540 Tm (ACHIEVEMENTS) Tj ET
+BT /F1 10 Tf 0.04 0.09 0.16 rg 1 0 0 1 54 525 Tm (- Achieved a CGPA of 9.5 in undergraduate studies at REVA University.) Tj ET
+BT /F1 10 Tf 0.04 0.09 0.16 rg 1 0 0 1 54 511 Tm (- Actively engaged in technology-focused project ideation and hackathon planning.) Tj ET
+0.85 0.88 0.92 RG 0.7 w 54 499 m 558 499 l S
+BT /F2 11 Tf 0.05 0.58 0.53 rg 1 0 0 1 54 483 Tm (TECHNICAL SKILLS) Tj ET
+BT /F1 10 Tf 0.04 0.09 0.16 rg 1 0 0 1 54 468 Tm (Programming Languages: Python, C, SQL) Tj ET
+BT /F1 10 Tf 0.04 0.09 0.16 rg 1 0 0 1 54 454 Tm (Web Technologies: HTML, CSS, JavaScript, React.js) Tj ET
+BT /F1 10 Tf 0.04 0.09 0.16 rg 1 0 0 1 54 440 Tm (Databases: MySQL, PostgreSQL, Supabase) Tj ET
+BT /F1 10 Tf 0.04 0.09 0.16 rg 1 0 0 1 54 426 Tm (Developer Tools: Git, GitHub, Visual Studio Code, Postman) Tj ET
+BT /F1 10 Tf 0.04 0.09 0.16 rg 1 0 0 1 54 412 Tm (Core Areas: Artificial Intelligence, Machine Learning Fundamentals, Problem-Solving) Tj ET
+0.85 0.88 0.92 RG 0.7 w 54 400 m 558 400 l S
+BT /F2 11 Tf 0.05 0.58 0.53 rg 1 0 0 1 54 384 Tm (PROJECTS) Tj ET
+BT /F2 10 Tf 0.04 0.09 0.16 rg 1 0 0 1 54 369 Tm (1. Smart Medication Dispenser \(IoT, Healthcare Tech, Automation, AI/ML\)) Tj ET
+BT /F1 9.5 Tf 0.04 0.09 0.16 rg 1 0 0 1 54 356 Tm (   Conceptualized a smart medication management solution for elderly individuals and people with) Tj ET
+BT /F1 9.5 Tf 0.04 0.09 0.16 rg 1 0 0 1 54 344 Tm (   memory difficulties, focusing on scheduled reminders and automated dispensing.) Tj ET
+BT /F2 10 Tf 0.04 0.09 0.16 rg 1 0 0 1 54 328 Tm (2. Sahara AI - AI-Powered Social Support Platform \(AI, Conversational AI, Web App\)) Tj ET
+BT /F1 9.5 Tf 0.04 0.09 0.16 rg 1 0 0 1 54 315 Tm (   Conceptualized an AI-powered platform providing accessible social and emotional support) Tj ET
+BT /F1 9.5 Tf 0.04 0.09 0.16 rg 1 0 0 1 54 303 Tm (   through interactive conversations and supportive guidance.) Tj ET
+BT /F2 10 Tf 0.04 0.09 0.16 rg 1 0 0 1 54 287 Tm (3. JalRakshak 2.0 - Smart Water Management System \(IoT, Web, Smart Monitoring, Sustainability\)) Tj ET
+BT /F1 9.5 Tf 0.04 0.09 0.16 rg 1 0 0 1 54 274 Tm (   Proposed an intelligent water management solution focused on water conservation and efficient) Tj ET
+BT /F1 9.5 Tf 0.04 0.09 0.16 rg 1 0 0 1 54 262 Tm (   resource utilization via IoT, web technologies, and intelligent monitoring.) Tj ET
+BT /F2 10 Tf 0.04 0.09 0.16 rg 1 0 0 1 54 246 Tm (4. Cafe Booking System \(Web Development, Database, Full-Stack\)) Tj ET
+BT /F1 9.5 Tf 0.04 0.09 0.16 rg 1 0 0 1 54 233 Tm (   Digital table reservation and management platform built to streamline cafe seating and reduce) Tj ET
+BT /F1 9.5 Tf 0.04 0.09 0.16 rg 1 0 0 1 54 221 Tm (   walk-in wait times. Repository: https://github.com/csvani2006/cafe-booking-system) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4843
+%%EOF
